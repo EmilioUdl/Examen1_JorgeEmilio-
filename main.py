@@ -5,6 +5,7 @@ def main():
     op.leerNumeros()
     op.rectangulo()
     op.triangulo()
+    op.circulo()
     op.mostrarResultado()
 
 if __name__ == "__main__":
